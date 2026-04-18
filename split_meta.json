@@ -1,0 +1,42 @@
+{
+  "model_name": "yiyanghkust/finbert-tone",
+  "max_len": 256,
+  "batch_size": 8,
+  "task_a": {
+    "train": 24,
+    "test": 6,
+    "num_classes": 3,
+    "classes": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "task_b": {
+    "train": 24464,
+    "test": 6117,
+    "num_classes": 5,
+    "classes": [
+      "cybersecurity",
+      "macroeconomic",
+      "operational",
+      "other",
+      "regulatory"
+    ]
+  },
+  "task_c": {
+    "train": 219,
+    "test": 55,
+    "num_classes": 8,
+    "classes": [
+      "acquisition_disposition",
+      "agreement_termination",
+      "charter_amendment",
+      "financial_results",
+      "leadership_change",
+      "material_agreement",
+      "other_event",
+      "regulation_fd"
+    ]
+  }
+}
